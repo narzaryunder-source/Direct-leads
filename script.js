@@ -14,7 +14,7 @@
    WhatsApp with the message pre-filled, letting the visitor pick
    the chat — so nothing breaks before you add your number.
    ============================================================ */
-const WHATSAPP_NUMBER = "";
+const WHATSAPP_NUMBER = "916001677718";
 
 (function () {
   'use strict';
