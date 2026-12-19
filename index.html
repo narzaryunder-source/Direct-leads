@@ -7,21 +7,22 @@
   <meta name="description" content="Direct Leads builds hand-verified B2B lead lists for Indian digital marketing agencies, web design studios and SaaS teams — live websites, public emails, phones and a custom opening line in every row. Get a free 10-lead sample for your niche and city." />
   <meta name="theme-color" content="#0B1F3A" />
   <meta name="author" content="Direct Leads" />
+  <link rel="canonical" href="https://directleads.netlify.app/" />
 
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Direct Leads" />
   <meta property="og:title" content="Direct Leads — Verified B2B Lead Lists for Indian Agencies &amp; SaaS Teams" />
   <meta property="og:description" content="Hand-checked local business leads — live websites, public emails, phones and a custom opening line per row. Built for your niche and city, delivered in 24–48 hours." />
-  <meta property="og:url" content="https://narzaryunder-source.github.io/Direct-leads/" />
-  <meta property="og:image" content="https://narzaryunder-source.github.io/Direct-leads/assets/banner.png" />
+  <meta property="og:url" content="https://directleads.netlify.app/" />
+  <meta property="og:image" content="https://directleads.netlify.app/assets/banner.png" />
   <meta property="og:image:width" content="1584" />
   <meta property="og:image:height" content="396" />
   <meta property="og:image:alt" content="Direct Leads — Verified B2B lead lists for Indian agencies and SaaS teams" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Direct Leads — Verified B2B Lead Lists for Indian Agencies &amp; SaaS Teams" />
   <meta name="twitter:description" content="Hand-checked local business leads — live websites, public emails, phones and a custom opening line per row. Built for your niche and city, delivered in 24–48 hours." />
-  <meta name="twitter:image" content="https://narzaryunder-source.github.io/Direct-leads/assets/banner.png" />
+  <meta name="twitter:image" content="https://directleads.netlify.app/assets/banner.png" />
 
   <!-- Icons -->
   <link rel="icon" href="assets/favicon.ico" sizes="any" />
@@ -57,9 +58,11 @@
     <symbol id="ico-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></symbol>
     <symbol id="ico-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="ico-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="ico-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></symbol>
+    <symbol id="ico-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 17.5l9 5 9-5"/></symbol>
   </svg>
 
-  <!-- ============ 1. STICKY HEADER ============ -->
+  <!-- ============ STICKY HEADER ============ -->
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Direct Leads — home">
@@ -72,6 +75,7 @@
         <a href="#how-it-works">How it works</a>
         <a href="#who-its-for">Who it's for</a>
         <a href="#faq">FAQ</a>
+        <a class="nav-order" href="order.html">Order leads</a>
         <a class="btn btn-gold nav-cta" href="#sample">Get a free sample</a>
       </nav>
 
@@ -86,12 +90,14 @@
 
   <main id="main">
 
-    <!-- ============ 2. HERO ============ -->
+    <!-- ============ HERO ============ -->
     <section class="hero" id="hero">
+      <div class="hero-orb hero-orb-a" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-b" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-copy">
           <span class="pill"><span class="pill-dot" aria-hidden="true"></span> INDIA B2B LEAD INTELLIGENCE</span>
-          <h1>Verified B2B lead lists for Indian agencies &amp; SaaS teams</h1>
+          <h1>Verified B2B lead lists for Indian <span class="h1-gold">agencies &amp; SaaS teams</span></h1>
           <p class="hero-sub">Hand-checked local business leads — live websites, public emails, phones and a custom opening line per row. Built for your niche and city, delivered in 24–48 hours.</p>
 
           <div class="hero-actions">
@@ -103,6 +109,7 @@
               <svg class="icon icon-fill" aria-hidden="true"><use href="#ico-wa"/></svg>
               WhatsApp us
             </a>
+            <a class="hero-link" href="order.html">Or order a pack <span aria-hidden="true">→</span></a>
           </div>
 
           <ul class="trust-chips" aria-label="What is verified in every lead">
@@ -158,7 +165,7 @@
       </div>
     </section>
 
-    <!-- ============ 3. WHAT IS INSIDE EVERY ROW ============ -->
+    <!-- ============ WHAT IS INSIDE EVERY ROW ============ -->
     <section class="section" id="inside">
       <div class="container">
         <div class="section-head reveal">
@@ -202,7 +209,7 @@
       </div>
     </section>
 
-    <!-- ============ 4. HOW IT WORKS ============ -->
+    <!-- ============ HOW IT WORKS ============ -->
     <section class="section section-tight" id="how-it-works">
       <div class="container">
         <div class="section-head reveal">
@@ -230,7 +237,7 @@
       </div>
     </section>
 
-    <!-- ============ 5. FREE SAMPLES ============ -->
+    <!-- ============ FREE SAMPLES ============ -->
     <section class="section" id="sample">
       <div class="container">
         <div class="section-head reveal">
@@ -290,7 +297,71 @@
       </div>
     </section>
 
-    <!-- ============ 6. WHO IT'S FOR ============ -->
+    <!-- ============ LEAD PACKS ============ -->
+    <section class="section section-packs" id="packs">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">LEAD PACKS</span>
+          <h2>Lead packs — hand-verified, ready to use</h2>
+          <p>Pick a pack, tell us your niche and city, and get a free 3-lead preview before you pay.</p>
+        </div>
+
+        <div class="packs-grid">
+          <article class="pack-card reveal">
+            <div class="pack-head">
+              <h3 class="pack-name">Starter Trial</h3>
+              <p class="pack-leads">50 verified leads</p>
+            </div>
+            <div class="pack-price"><span class="pack-currency">₹</span>800</div>
+            <p class="pack-delivery"><svg class="icon" aria-hidden="true"><use href="#ico-clock"/></svg> 24 hours delivery</p>
+            <ul class="pack-features">
+              <li><svg class="icon" aria-hidden="true"><use href="#ico-check"/></svg> 50 hand-verified leads in your niche &amp; city</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ico-check"/></svg> Custom opener per row</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ico-check"/></svg> Need-signal column included</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ico-check"/></svg> Free 3-lead preview before payment</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="order.html?pack=50">Start your order</a>
+          </article>
+
+          <article class="pack-card pack-featured reveal">
+            <span class="pack-badge">MOST POPULAR</span>
+            <div class="pack-head">
+              <h3 class="pack-name">Growth</h3>
+              <p class="pack-leads">100 verified leads</p>
+            </div>
+            <div class="pack-price"><span class="pack-currency">₹</span>1,500</div>
+            <p class="pack-delivery"><svg class="icon" aria-hidden="true"><use href="#ico-clock"/></svg> 24–48 hours delivery</p>
+            <ul class="pack-features">
+              <li><svg class="icon" aria-hidden="true"><use href="#ico-check"/></svg> 100 hand-verified leads in your niche &amp; city</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ico-check"/></svg> Custom opener per row</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ico-check"/></svg> Need-signal column included</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ico-check"/></svg> Free 3-lead preview before payment</li>
+            </ul>
+            <a class="btn btn-gold btn-block" href="order.html?pack=100">Start your order</a>
+          </article>
+
+          <article class="pack-card reveal">
+            <div class="pack-head">
+              <h3 class="pack-name">Scale</h3>
+              <p class="pack-leads">200 verified leads</p>
+            </div>
+            <div class="pack-price"><span class="pack-currency">₹</span>2,500</div>
+            <p class="pack-delivery"><svg class="icon" aria-hidden="true"><use href="#ico-clock"/></svg> 24–48 hours delivery</p>
+            <ul class="pack-features">
+              <li><svg class="icon" aria-hidden="true"><use href="#ico-check"/></svg> 200 hand-verified leads in your niche &amp; city</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ico-check"/></svg> Custom opener per row</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ico-check"/></svg> Need-signal column included</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ico-check"/></svg> Free 3-lead preview before payment</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="order.html?pack=200">Start your order</a>
+          </article>
+        </div>
+
+        <p class="packs-note reveal">Every lead: business name, area, website, public email, public phone and a custom opening line. Need-signal column included. Free replacement if more than 10% of emails hard-bounce. You get a free 3-lead preview before payment.</p>
+      </div>
+    </section>
+
+    <!-- ============ WHO IT'S FOR ============ -->
     <section class="section section-tight" id="who-its-for">
       <div class="container">
         <div class="section-head reveal">
@@ -323,7 +394,7 @@
       </div>
     </section>
 
-    <!-- ============ 7. WHY DIRECT LEADS ============ -->
+    <!-- ============ WHY DIRECT LEADS ============ -->
     <section class="section" id="why">
       <div class="container">
         <div class="section-head reveal">
@@ -364,7 +435,7 @@
       </div>
     </section>
 
-    <!-- ============ 8. FAQ ============ -->
+    <!-- ============ FAQ ============ -->
     <section class="section section-tight" id="faq">
       <div class="container">
         <div class="section-head reveal">
@@ -441,14 +512,14 @@
               </button>
             </h3>
             <div class="faq-a" id="faq6" role="region" aria-labelledby="faq6-q" hidden>
-              <p>Email or WhatsApp with your niche and city; pricing is shared on request.</p>
+              <p>Email or WhatsApp with your niche and city; pricing is shared on request. Or pick a pack on the <a class="text-link" href="order.html">Lead order page</a>.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ 9. CONTACT / CTA BAND ============ -->
+    <!-- ============ CONTACT / CTA BAND ============ -->
     <section class="section" id="contact">
       <div class="container">
         <div class="cta-band reveal">
@@ -462,6 +533,10 @@
               <svg class="icon icon-fill" aria-hidden="true"><use href="#ico-wa"/></svg>
               WhatsApp us
             </a>
+            <a class="btn btn-outline" href="order.html">
+              <svg class="icon" aria-hidden="true"><use href="#ico-layers"/></svg>
+              Order a pack
+            </a>
           </div>
           <p class="cta-note">Replies by email and WhatsApp.</p>
         </div>
@@ -469,7 +544,7 @@
     </section>
   </main>
 
-  <!-- ============ 10. FOOTER ============ -->
+  <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-top">
@@ -482,6 +557,7 @@
 
       <nav class="footer-links" aria-label="Footer">
         <a href="#sample">Samples</a>
+        <a href="order.html">Order leads</a>
         <a href="#faq">FAQ</a>
         <a href="https://www.linkedin.com/in/mohan-narzarymahon-6675a0457" target="_blank" rel="noopener">LinkedIn</a>
         <a href="mailto:narzarymahonmohan@gmail.com">Email</a>
